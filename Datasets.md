@@ -1,2 +1,4 @@
 * Single-cell spatial immune landscapes of primary and metastatic brain tumours _[dataset](https://zenodo.org/record/7383719#.Y_joT3bMI7E)_
 * Spatial Transcriptomics Reveals Genes Associated with Dysregulated Mitochondrial Functions and Stress Signaling in Alzheimer Disease _[dataset](https://data.mendeley.com/datasets/6s959w2zyr/1)_
+* Single-cell transcriptomic profiling of the aging mouse brain _[dataset](https://singlecell.broadinstitute.org/single_cell/study/SCP263/aging-mouse-brain)_
+* Single nuclei RNAseq of rat area nucleus accumbens after morphine exposure _[dataset](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE171165)_
