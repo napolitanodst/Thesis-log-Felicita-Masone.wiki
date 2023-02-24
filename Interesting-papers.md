@@ -1,3 +1,4 @@
 * [Single-cell spatial immune landscapes of primary and metastatic brain tumours](https://doi.org/10.1038/s41586-022-05680-3)
 * [Spatial transcriptomic brain imaging reveals the effects of immunomodulation therapy upon specific regional brain cells in mouse dementia model](https://doi.org/10.1101/2023.01.20.524845)
 * [Discovery of Novel Drug Candidates for Alzheimer’s Disease by Molecular Network Modeling](https://www.frontiersin.org/articles/10.3389/fnagi.2022.850217/full)
+* [Spatial Transcriptomics Reveals Genes Associated with Dysregulated Mitochondrial Functions and Stress Signaling in Alzheimer Disease](https://www.sciencedirect.com/science/article/pii/S2589004220307483)
