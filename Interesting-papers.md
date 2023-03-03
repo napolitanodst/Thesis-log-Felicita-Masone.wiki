@@ -4,3 +4,4 @@
 * [Spatial Transcriptomics Reveals Genes Associated with Dysregulated Mitochondrial Functions and Stress Signaling in Alzheimer Disease](https://www.sciencedirect.com/science/article/pii/S2589004220307483)
 * [Single-cell transcriptomic profiling of the aging mouse brain](https://www.nature.com/articles/s41593-019-0491-3)
 * [Single nucleus transcriptomic analysis of rat nucleus accumbens reveals cell type-specific patterns of gene expression associated with volitional morphine intake](https://www.nature.com/articles/s41398-022-02135-1)
+* [Spatial transcriptome data from coronal mouse brain sections after striatal injection of heme and heme-hemopexin](https://www.sciencedirect.com/science/article/pii/S2352340922000786)
