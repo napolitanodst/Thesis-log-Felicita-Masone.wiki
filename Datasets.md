@@ -2,3 +2,4 @@
 * Spatial Transcriptomics Reveals Genes Associated with Dysregulated Mitochondrial Functions and Stress Signaling in Alzheimer Disease _[dataset](https://data.mendeley.com/datasets/6s959w2zyr/1)_
 * Single-cell transcriptomic profiling of the aging mouse brain _[dataset](https://singlecell.broadinstitute.org/single_cell/study/SCP263/aging-mouse-brain)_
 * Single nuclei RNAseq of rat area nucleus accumbens after morphine exposure _[dataset](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE171165)_
+* Spatial transcriptome analysis defines heme as a hemopexin-targetable inflammatoxin in the brain _[dataset](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE182127)_
