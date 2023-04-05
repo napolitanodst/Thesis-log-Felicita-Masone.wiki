@@ -1,0 +1,5 @@
+* [Museum of spatial transcriptomics](https://doi.org/10.1038/s41592-022-01409-2)
+* [Transcriptome-scale spatial gene expression in the HDLPFC](http://research.libd.org/spatialLIBD)
+* [SpatialExperiment: infrastructure for spatiallyresolved transcriptomics data in R using Bioconductor](https://doi.org/10.1093/bioinformatics/btac299)
+* [Practical impacts of genomic data “cleaning” on biological discovery using surrogate variable analysis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4636836/)
+* [Orchestrating Spatially-Resolved Transcriptomics Analysis with Bioconductor](https://lmweber.org/OSTA-book/index.html)
