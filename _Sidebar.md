@@ -2,12 +2,11 @@
 [Welcome](https://github.com/napolitanodst/ST-thesis-log/wiki)
 
 ## LOG
-### February 
-* [21/02/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/02-21-2023)
-* [23/02/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/02-23-2023)
-* [24/02/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/02-24-2023)
-* [26/02/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/02-26-2023)
-* [28/02/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/02-28-2023)
+### April
+* [01/04/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/04-01-2023)
+* [03/04/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/04-03-2023)
+* [04/04/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/04-04-2023)
+* [06/04/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/06-04-2023)
 
 ### March
 * [03/03/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/03-03-2023)
@@ -25,11 +24,12 @@
 * [25/03/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/03-25-2023)
 * [27/03/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/03-27-2023)
 
-### April
-* [01/04/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/04-01-2023)
-* [03/04/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/04-03-2023)
-* [04/04/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/04-04-2023)
-* [06/04/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/06-04-2023)
+### February 
+* [21/02/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/02-21-2023)
+* [23/02/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/02-23-2023)
+* [24/02/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/02-24-2023)
+* [26/02/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/02-26-2023)
+* [28/02/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/02-28-2023)
 
 ## DATASETS
 * [Interesting datasets](https://github.com/napolitanodst/ST-thesis-log/wiki/Datasets)
