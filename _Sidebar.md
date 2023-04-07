@@ -29,6 +29,7 @@
 * [01/04/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/04-01-2023)
 * [03/04/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/04-03-2023)
 * [04/04/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/04-04-2023)
+* [06/04/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/06-04-2023)
 
 ## DATASETS
 * [Interesting datasets](https://github.com/napolitanodst/ST-thesis-log/wiki/Datasets)
