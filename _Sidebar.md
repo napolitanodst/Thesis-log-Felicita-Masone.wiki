@@ -8,6 +8,8 @@
 * [04/04/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/04-04-2023)
 * [06/04/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/06-04-2023)
 * [12/04/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/12-04-2023)
+* [14/04/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/14-04-2023)
+* [15/04/2023]
 
 ### March
 * [03/03/2023](https://github.com/napolitanodst/ST-thesis-log/wiki/03-03-2023)
